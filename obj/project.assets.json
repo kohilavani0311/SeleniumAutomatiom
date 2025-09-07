@@ -132,11 +132,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\kokila vani\\Desktop\\New folder\\testing\\SeleniumDemo\\SeleniumDemo.csproj",
+      "projectUniqueName": "C:\\Users\\kokila vani\\Desktop\\New folder\\SeliniumAutomation\\SeleniumDemo\\SeleniumDemo.csproj",
       "projectName": "SeleniumDemo",
-      "projectPath": "C:\\Users\\kokila vani\\Desktop\\New folder\\testing\\SeleniumDemo\\SeleniumDemo.csproj",
+      "projectPath": "C:\\Users\\kokila vani\\Desktop\\New folder\\SeliniumAutomation\\SeleniumDemo\\SeleniumDemo.csproj",
       "packagesPath": "C:\\Users\\kokila vani\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\kokila vani\\Desktop\\New folder\\testing\\SeleniumDemo\\obj\\",
+      "outputPath": "C:\\Users\\kokila vani\\Desktop\\New folder\\SeliniumAutomation\\SeleniumDemo\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
